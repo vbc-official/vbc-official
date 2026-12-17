@@ -2,10 +2,12 @@
 
 Open-source **AI Skills & Agent Toolkits** (English & Vietnamese) for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 
-> **117 standalone repositories** - Install only the exact skill you need without cloning a heavy bundle:
+> **1,135+ standalone repositories** (515 Vietnamese Enterprise & State Admin Skills + 500 Universal English Skills + 116 Bilingual AI Toolkits + Flagship Suites) - Install only the exact skill you need without cloning a heavy bundle:
 > ```bash
 > git clone https://github.com/vbc-official/<skill-name>.git
 > ```
+>
+> Every repository includes full step-by-step `README.md`, `SKILL.md`, and 5-language CLI runners (**Python, TypeScript, JavaScript, Shell, PowerShell**), plus **Nghị định 30/2020/NĐ-CP** A4 formatting standards (`templates/mau-van-ban-a4-nd30.html`) for state documents, contracts, and administrative procedures.
 
 ---
 
