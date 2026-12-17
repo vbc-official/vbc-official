@@ -6,7 +6,7 @@ Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigrav
 > ```bash
 > git clone https://github.com/vbc-official/<skill-slug>.git
 > ```
-> Every repository includes a full `README.md`, `SKILL.md`, and 5-language CLI runners (**Python, TypeScript, JavaScript, Shell, PowerShell**), plus **Nghị định 30/2020/NĐ-CP** A4 print templates (`templates/mau-van-ban-a4-nd30.html`) for state documents, contracts, and administrative procedures.
+> Every repository includes a full `README.md` and `SKILL.md`, plus **Nghị định 30/2020/NĐ-CP** A4 print templates (`templates/mau-van-ban-a4-nd30.html`) for state documents, contracts, and administrative procedures.
 
 ---
 
