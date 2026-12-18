@@ -3,7 +3,7 @@
 Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
 
-- **1,156+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
+- **1,166+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
   git clone https://github.com/vbc-official/<skill-slug>.git
   ```
@@ -40,6 +40,16 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [mcp-server-zero-dep-scaffolder](https://github.com/vbc-official/mcp-server-zero-dep-scaffolder) | Zero-Dep JSON-RPC 2.0 MCP Scaffolder / Tạo MCP Server `stdio` không thư viện ngoài & test tự động |
 | [openapi-sdk-contract-tester](https://github.com/vbc-official/openapi-sdk-contract-tester) | OpenAPI Compactor, Breaking-Change Detector & Fetch SDK / Nén OpenAPI, bắt lỗi API & sinh SDK thuần |
 | [multi-agent-eval-benchmark](https://github.com/vbc-official/multi-agent-eval-benchmark) | 0-LLM Agent Skill Evaluator & Rubric Grader / Chấm điểm chất lượng Skill & đầu ra Agent không tốn token |
+| [vn-vas-bctc-tt99-2026](https://github.com/vbc-official/vn-vas-bctc-tt99-2026) | Lập BCTC Thông tư 99/2025/TT-BTC (thay TT 200), chuyển mã TK & xuất XML chuẩn HTKK |
+| [vn-land-realestate-law-2026](https://github.com/vbc-official/vn-land-realestate-law-2026) | Tính thuế phí sang tên theo Bảng giá đất 2026, kiểm tra pháp lý mở bán & đặt cọc BĐS |
+| [vn-labor-discipline-dispute-2026](https://github.com/vbc-official/vn-labor-discipline-dispute-2026) | Kiểm tra 7 bước kỷ luật/sa thải BLLĐ 2019, tính trợ cấp thôi việc & quyết định NĐ 30 |
+| [vn-trademark-noip-ip-toolkit](https://github.com/vbc-official/vn-trademark-noip-ip-toolkit) | Phân nhóm Nice (45 nhóm), tính lệ phí Cục SHTT & xuất Tờ khai nhãn hiệu Mẫu 08-NH |
+| [vn-food-safety-atvstp-dossier](https://github.com/vbc-official/vn-food-safety-atvstp-dossier) | Kiểm định nhãn hàng hóa NĐ 43/111, chỉ tiêu kiểm nghiệm & Bản tự công bố Mẫu 01 NĐ 15 |
+| [rag-hybrid-chunker-reranker](https://github.com/vbc-official/rag-hybrid-chunker-reranker) | Heading-Aware Chunker & Local BM25/RRF / Cắt chunk giữ ngữ cảnh & tìm kiếm 0-API giảm 90% token |
+| [docker-vps-hardening-auditor](https://github.com/vbc-official/docker-vps-hardening-auditor) | CIS Docker, Compose, Nginx & SSH Auditor / Quét bảo mật VPS Docker & sinh cấu hình vá lỗi |
+| [sql-migration-zero-downtime-guard](https://github.com/vbc-official/sql-migration-zero-downtime-guard) | PostgreSQL & MySQL Lock Linter / Bắt lỗi khóa bảng SQL & tách pha Expand-Contract |
+| [playwright-self-healing-e2e-gen](https://github.com/vbc-official/playwright-self-healing-e2e-gen) | Role-First Playwright Gen & Selector Auditor / Sinh test Playwright bền vững & sửa selector |
+| [monorepo-affected-ci-optimizer](https://github.com/vbc-official/monorepo-affected-ci-optimizer) | Monorepo Affected Graph & Selective CI / Phân tích gói bị ảnh hưởng giảm 70-90% log CI |
 
 ---
 
@@ -47,7 +57,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 
 | Collection | Repos | Filter |
 | :--- | :---: | :--- |
-| **All Standalone Repositories** | 1,156 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
+| **All Standalone Repositories** | 1,166 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
 | **State Docs, Contracts & TTHC (NĐ 30/2020)** | 40 | [topic:nd30-2020](https://github.com/vbc-official?tab=repositories&q=topic:nd30-2020) |
 | **Vietnamese Enterprise Skills** | 515 | [topic:vbc-vietnam](https://github.com/vbc-official?tab=repositories&q=topic:vbc-vietnam) |
 | **Universal English Agent Skills** | 500 | [topic:universal-skills](https://github.com/vbc-official?tab=repositories&q=topic:universal-skills) |
