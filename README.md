@@ -3,7 +3,7 @@
 Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
 
-- **1,167+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
+- **1,168+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
   git clone https://github.com/vbc-official/<skill-slug>.git
   ```
@@ -51,6 +51,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [playwright-self-healing-e2e-gen](https://github.com/vbc-official/playwright-self-healing-e2e-gen) | Role-First Playwright Gen & Selector Auditor / Sinh test Playwright bền vững & sửa selector |
 | [monorepo-affected-ci-optimizer](https://github.com/vbc-official/monorepo-affected-ci-optimizer) | Monorepo Affected Graph & Selective CI / Phân tích gói bị ảnh hưởng giảm 70-90% log CI |
 | [vps-website-aapanel-shield](https://github.com/vbc-official/vps-website-aapanel-shield) | Linux VPS, aaPanel & Nginx WAF/Anti-CC/Webshell Shield / Bảo vệ tối đa VPS, aaPanel & Website |
+| [vps-auto-panel-manager](https://github.com/vbc-official/vps-auto-panel-manager) | Auto-Hardening VPS Provisioner & aaPanel-Style CLI/API Site Manager / Tự tạo bảo mật & quản trị VPS/Web như aaPanel |
 
 ---
 
@@ -58,7 +59,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 
 | Collection | Repos | Filter |
 | :--- | :---: | :--- |
-| **All Standalone Repositories** | 1,167 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
+| **All Standalone Repositories** | 1,168 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
 | **State Docs, Contracts & TTHC (NĐ 30/2020)** | 40 | [topic:nd30-2020](https://github.com/vbc-official?tab=repositories&q=topic:nd30-2020) |
 | **Vietnamese Enterprise Skills** | 515 | [topic:vbc-vietnam](https://github.com/vbc-official?tab=repositories&q=topic:vbc-vietnam) |
 | **Universal English Agent Skills** | 500 | [topic:universal-skills](https://github.com/vbc-official?tab=repositories&q=topic:universal-skills) |
