@@ -18,7 +18,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [vn-tmdt-compliance](https://github.com/vbc-official/vn-tmdt-compliance) | Chuẩn hóa pháp lý website TMĐT Việt Nam (Luật TMĐT 2025, NĐ 248/2026 & NĐ 30/2020) |
 | [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Đọc gói XML/ZIP `hoadondientu.gdt.gov.vn`, API T-VAN, đối soát 2026 & xuất XML chuẩn HTKK/eTax |
 | [fb-ads-optimizer](https://github.com/vbc-official/fb-ads-optimizer) | Meta/Facebook Ads ODAX v24.0 & CAPI Automation / Tự động thiết lập & tối ưu Meta Ads (Luật QC 2026) |
-| [vn-pdpd-privacy-audit](https://github.com/vbc-official/vn-pdpd-privacy-audit) | Kiểm toán tuân thủ Bảo vệ dữ liệu cá nhân (NĐ 13/2023 & Luật BVDLCN 2025/2026) & DPIA |
+| [vn-pdpd-privacy-audit](https://github.com/vbc-official/vn-pdpd-privacy-audit) | Kiểm toán tuân thủ Bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15 & NĐ 356/2025/NĐ-CP) & DPIA |
 | [vn-bhxh-payroll-2026](https://github.com/vbc-official/vn-bhxh-payroll-2026) | Tính lương gross-to-net, BHXH/BHYT/BHTN/KPCĐ & Thuế TNCN 5 bậc 2026 |
 | [vn-nd30-document-engine](https://github.com/vbc-official/vn-nd30-document-engine) | Tạo & kiểm định văn bản hành chính `.docx` / HTML chuẩn A4 Nghị định 30/2020/NĐ-CP |
 | [vn-vietqr-einvoice-toolkit](https://github.com/vbc-official/vn-vietqr-einvoice-toolkit) | Tạo & kiểm tra VietQR NAPAS 247 CRC-16 + Hóa đơn điện tử NĐ 123/2020 & TT 78/2021 |
