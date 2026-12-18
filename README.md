@@ -3,7 +3,7 @@
 Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
 
-- **1,148+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
+- **1,156+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
   git clone https://github.com/vbc-official/<skill-slug>.git
   ```
@@ -32,6 +32,14 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [ai-token-context-optimizer](https://github.com/vbc-official/ai-token-context-optimizer) | TOON Encoder, Prompt Slimmer & .aiignore / Nén JSON sang TOON & tối ưu ngữ cảnh (tiết kiệm 45-65% token) |
 | [agent-memory-handoff](https://github.com/vbc-official/agent-memory-handoff) | Delta Checkpoint & SHA-256 Handoff / Điểm kiểm tra chuyển phiên & giao việc subagent (tiết kiệm 75-90% token) |
 | [llm-cache-model-router](https://github.com/vbc-official/llm-cache-model-router) | Tiered Model Router & Prompt Cache Auditor / Định tuyến model theo độ khó & tối ưu Prompt Cache |
+| [vn-hkd-individual-tax-2026](https://github.com/vbc-official/vn-hkd-individual-tax-2026) | Thuế Hộ kinh doanh 2026 (bỏ thuế khoán NQ 198), HĐĐT máy tính tiền & xuất XML 01/CNKD |
+| [vn-contract-risk-redliner](https://github.com/vbc-official/vn-contract-risk-redliner) | Quét bẫy rủi ro hợp đồng VN (Luật TM & BLDS 2015) & xuất bảng sửa đổi Redline chuẩn A4 NĐ 30 |
+| [vn-ebidding-muasamcong-toolkit](https://github.com/vbc-official/vn-ebidding-muasamcong-toolkit) | Đánh giá E-HSDT `muasamcong.mpi.gov.vn`, tính bảo lãnh dự thầu & checklist đóng thầu |
+| [vn-customs-vnaccs-hs-auditor](https://github.com/vbc-official/vn-customs-vnaccs-hs-auditor) | Đối soát chứng từ XNK VNACCS (Invoice/PL/BL/CO), tính CIF Incoterms 2020 & thuế ưu đãi C/O |
+| [git-pr-security-secret-guard](https://github.com/vbc-official/git-pr-security-secret-guard) | Secret, PII & OWASP Pre-Commit Guard / Quét bảo mật Secret, PII Việt Nam & tóm tắt PR tiết kiệm token |
+| [mcp-server-zero-dep-scaffolder](https://github.com/vbc-official/mcp-server-zero-dep-scaffolder) | Zero-Dep JSON-RPC 2.0 MCP Scaffolder / Tạo MCP Server `stdio` không thư viện ngoài & test tự động |
+| [openapi-sdk-contract-tester](https://github.com/vbc-official/openapi-sdk-contract-tester) | OpenAPI Compactor, Breaking-Change Detector & Fetch SDK / Nén OpenAPI, bắt lỗi API & sinh SDK thuần |
+| [multi-agent-eval-benchmark](https://github.com/vbc-official/multi-agent-eval-benchmark) | 0-LLM Agent Skill Evaluator & Rubric Grader / Chấm điểm chất lượng Skill & đầu ra Agent không tốn token |
 
 ---
 
@@ -39,7 +47,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 
 | Collection | Repos | Filter |
 | :--- | :---: | :--- |
-| **All Standalone Repositories** | 1,148 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
+| **All Standalone Repositories** | 1,156 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
 | **State Docs, Contracts & TTHC (NĐ 30/2020)** | 40 | [topic:nd30-2020](https://github.com/vbc-official?tab=repositories&q=topic:nd30-2020) |
 | **Vietnamese Enterprise Skills** | 515 | [topic:vbc-vietnam](https://github.com/vbc-official?tab=repositories&q=topic:vbc-vietnam) |
 | **Universal English Agent Skills** | 500 | [topic:universal-skills](https://github.com/vbc-official?tab=repositories&q=topic:universal-skills) |
