@@ -1,6 +1,7 @@
 # Vietnam Enterprise Community Development Co., Ltd. (VBC)
 
-Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
+Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
+Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
 
 - **1,142+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
@@ -14,17 +15,17 @@ Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigrav
 
 | Repository | Focus |
 | :--- | :--- |
-| [vn-tmdt-compliance](https://github.com/vbc-official/vn-tmdt-compliance) | Vietnam E-Commerce Law 2025, Decree 248/2026 & NĐ 30/2020 PDF toolkit |
-| [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Vietnam 2026 Corporate Tax toolkit (VAT, 5-bracket PIT, CIT 15/17/20%) |
-| [fb-ads-optimizer](https://github.com/vbc-official/fb-ads-optimizer) | Meta/Facebook Ads ODAX v24.0 automation, CAPI & Vietnam Ads Law 2026 |
-| [vn-pdpd-privacy-audit](https://github.com/vbc-official/vn-pdpd-privacy-audit) | Vietnam Personal Data Protection audit (NĐ 13/2023 & PDP Law 2025/2026) & DPIA |
-| [vn-bhxh-payroll-2026](https://github.com/vbc-official/vn-bhxh-payroll-2026) | Vietnam 2026 Payroll, BHXH/BHYT/BHTN/KPCĐ & 5-bracket PIT batch engine |
-| [vn-nd30-document-engine](https://github.com/vbc-official/vn-nd30-document-engine) | Nghị định 30/2020/NĐ-CP A4 OOXML (.docx) & HTML builder + compliance auditor |
-| [vn-vietqr-einvoice-toolkit](https://github.com/vbc-official/vn-vietqr-einvoice-toolkit) | NAPAS 247 VietQR EMVCo CRC-16 generator & NĐ 123/TT 78 e-invoice validator |
-| [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli) | Unified zero-dependency CLI & offline catalog for 1,142+ VBC AI Skills |
-| [shopee-tiktok-profit-optimizer](https://github.com/vbc-official/shopee-tiktok-profit-optimizer) | Shopee & TikTok Shop Vietnam fee, tax, net profit & break-even ROAS engine |
-| [zalo-oa-zns-automator](https://github.com/vbc-official/zalo-oa-zns-automator) | Zalo OA v3 messaging, ZNS template validator, VND cost & webhook verifier |
-| [seo-geo-ai-auditor](https://github.com/vbc-official/seo-geo-ai-auditor) | Technical SEO & Generative Engine Optimization (GEO), Schema.org & llms.txt auditor |
+| [vn-tmdt-compliance](https://github.com/vbc-official/vn-tmdt-compliance) | Chuẩn hóa pháp lý website TMĐT Việt Nam (Luật TMĐT 2025, NĐ 248/2026 & NĐ 30/2020) |
+| [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Hỗ trợ khai báo & quyết toán thuế DN Việt Nam 2026 (GTGT, TNCN 5 bậc, TNDN) |
+| [fb-ads-optimizer](https://github.com/vbc-official/fb-ads-optimizer) | Meta/Facebook Ads ODAX v24.0 & CAPI Automation / Tự động thiết lập & tối ưu Meta Ads (Luật QC 2026) |
+| [vn-pdpd-privacy-audit](https://github.com/vbc-official/vn-pdpd-privacy-audit) | Kiểm toán tuân thủ Bảo vệ dữ liệu cá nhân (NĐ 13/2023 & Luật BVDLCN 2025/2026) & DPIA |
+| [vn-bhxh-payroll-2026](https://github.com/vbc-official/vn-bhxh-payroll-2026) | Tính lương gross-to-net, BHXH/BHYT/BHTN/KPCĐ & Thuế TNCN 5 bậc 2026 |
+| [vn-nd30-document-engine](https://github.com/vbc-official/vn-nd30-document-engine) | Tạo & kiểm định văn bản hành chính `.docx` / HTML chuẩn A4 Nghị định 30/2020/NĐ-CP |
+| [vn-vietqr-einvoice-toolkit](https://github.com/vbc-official/vn-vietqr-einvoice-toolkit) | Tạo & kiểm tra VietQR NAPAS 247 CRC-16 + Hóa đơn điện tử NĐ 123/2020 & TT 78/2021 |
+| [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli) | Zero-dependency CLI & Offline Catalog / Công cụ CLI tra cứu & cài đặt 1.142+ AI Skill VBC |
+| [shopee-tiktok-profit-optimizer](https://github.com/vbc-official/shopee-tiktok-profit-optimizer) | Tính phí sàn Shopee & TikTok Shop Việt Nam, thuế, lợi nhuận ròng SKU & ROAS hòa vốn |
+| [zalo-oa-zns-automator](https://github.com/vbc-official/zalo-oa-zns-automator) | Tự động hóa Zalo OA v3 & ZNS: kiểm tra template, chuẩn hóa SĐT `84...`, chi phí VND & webhook |
+| [seo-geo-ai-auditor](https://github.com/vbc-official/seo-geo-ai-auditor) | Technical SEO & GEO (AI Search) Auditor / Kiểm toán SEO, GEO, JSON-LD & llms.txt chuẩn AI |
 
 ---
 
