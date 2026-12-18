@@ -2,7 +2,7 @@
 
 Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 
-- **1,134+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
+- **1,135+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
   git clone https://github.com/vbc-official/<skill-slug>.git
   ```
@@ -17,6 +17,7 @@ Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigrav
 | [vn-tmdt-compliance](https://github.com/vbc-official/vn-tmdt-compliance) | Vietnam E-Commerce Law 2025, Decree 248/2026 & NĐ 30/2020 PDF toolkit |
 | [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Vietnam 2026 Corporate Tax toolkit (VAT, 5-bracket PIT, CIT 15/17/20%) |
 | [fb-ads-optimizer](https://github.com/vbc-official/fb-ads-optimizer) | Meta/Facebook Ads ODAX v24.0 automation, CAPI & Vietnam Ads Law 2026 |
+| [ai-news-video-generator](https://github.com/vbc-official/ai-news-video-generator) | URL-to-Broadcast News Video (auto-scraped photos, Ken Burns, xfade, Edge-TTS & SRT) |
 
 ---
 
@@ -24,7 +25,7 @@ Open-source **AI Skills & Agent Toolkits** (Vietnamese & English) for **Antigrav
 
 | Collection | Repos | Filter |
 | :--- | :---: | :--- |
-| **All Standalone Repositories** | 1,134 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
+| **All Standalone Repositories** | 1,135 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
 | **State Docs, Contracts & TTHC (NĐ 30/2020)** | 40 | [topic:nd30-2020](https://github.com/vbc-official?tab=repositories&q=topic:nd30-2020) |
 | **Vietnamese Enterprise Skills** | 515 | [topic:vbc-vietnam](https://github.com/vbc-official?tab=repositories&q=topic:vbc-vietnam) |
 | **Universal English Agent Skills** | 500 | [topic:universal-skills](https://github.com/vbc-official?tab=repositories&q=topic:universal-skills) |
