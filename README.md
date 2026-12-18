@@ -1,4 +1,4 @@
-# Vietnam Enterprise Community Development Co., Ltd. (VBC)
+# Vietnam Enterprise Community Development Co., Ltd.
 
 Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
