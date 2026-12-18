@@ -3,7 +3,7 @@
 Open-source **AI Skills & Agent Toolkits** for **Antigravity, Claude Code, Gemini CLI, Codex, and Cursor**.
 Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng Việt cho nghiệp vụ Việt Nam & Song ngữ Anh - Việt chuẩn SEO cho kỹ năng quốc tế).
 
-- **1,142+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
+- **1,148+ standalone skill repositories** (`1 Skill = 1 Repository`) - install only what you need:
   ```bash
   git clone https://github.com/vbc-official/<skill-slug>.git
   ```
@@ -26,6 +26,12 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [shopee-tiktok-profit-optimizer](https://github.com/vbc-official/shopee-tiktok-profit-optimizer) | Tính phí sàn Shopee & TikTok Shop Việt Nam, thuế, lợi nhuận ròng SKU & ROAS hòa vốn |
 | [zalo-oa-zns-automator](https://github.com/vbc-official/zalo-oa-zns-automator) | Tự động hóa Zalo OA v3 & ZNS: kiểm tra template, chuẩn hóa SĐT `84...`, chi phí VND & webhook |
 | [seo-geo-ai-auditor](https://github.com/vbc-official/seo-geo-ai-auditor) | Technical SEO & GEO (AI Search) Auditor / Kiểm toán SEO, GEO, JSON-LD & llms.txt chuẩn AI |
+| [codebase-ast-repomap](https://github.com/vbc-official/codebase-ast-repomap) | AST RepoMap & Targeted Line Reader / Bản đồ AST mã nguồn & đọc đúng dòng (tiết kiệm 80-90% token) |
+| [smart-log-diff-compressor](https://github.com/vbc-official/smart-log-diff-compressor) | Log & Git Diff Compressor / Nén log lỗi & lọc nhiễu git diff (tiết kiệm 85-95% token) |
+| [mcp-slim-tool-gateway](https://github.com/vbc-official/mcp-slim-tool-gateway) | MCP Schema Auditor & Profile Switcher / Kiểm toán & nén schema MCP theo profile (tiết kiệm 70-90% token) |
+| [ai-token-context-optimizer](https://github.com/vbc-official/ai-token-context-optimizer) | TOON Encoder, Prompt Slimmer & .aiignore / Nén JSON sang TOON & tối ưu ngữ cảnh (tiết kiệm 45-65% token) |
+| [agent-memory-handoff](https://github.com/vbc-official/agent-memory-handoff) | Delta Checkpoint & SHA-256 Handoff / Điểm kiểm tra chuyển phiên & giao việc subagent (tiết kiệm 75-90% token) |
+| [llm-cache-model-router](https://github.com/vbc-official/llm-cache-model-router) | Tiered Model Router & Prompt Cache Auditor / Định tuyến model theo độ khó & tối ưu Prompt Cache |
 
 ---
 
@@ -33,7 +39,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 
 | Collection | Repos | Filter |
 | :--- | :---: | :--- |
-| **All Standalone Repositories** | 1,142 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
+| **All Standalone Repositories** | 1,148 | [View all repositories](https://github.com/vbc-official?tab=repositories) |
 | **State Docs, Contracts & TTHC (NĐ 30/2020)** | 40 | [topic:nd30-2020](https://github.com/vbc-official?tab=repositories&q=topic:nd30-2020) |
 | **Vietnamese Enterprise Skills** | 515 | [topic:vbc-vietnam](https://github.com/vbc-official?tab=repositories&q=topic:vbc-vietnam) |
 | **Universal English Agent Skills** | 500 | [topic:universal-skills](https://github.com/vbc-official?tab=repositories&q=topic:universal-skills) |
