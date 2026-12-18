@@ -16,7 +16,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | Repository | Focus |
 | :--- | :--- |
 | [vn-tmdt-compliance](https://github.com/vbc-official/vn-tmdt-compliance) | Chuẩn hóa pháp lý website TMĐT Việt Nam (Luật TMĐT 2025, NĐ 248/2026 & NĐ 30/2020) |
-| [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Hỗ trợ khai báo & quyết toán thuế DN Việt Nam 2026 (GTGT, TNCN 5 bậc, TNDN) |
+| [vn-corporate-tax](https://github.com/vbc-official/vn-corporate-tax) | Đọc gói XML/ZIP `hoadondientu.gdt.gov.vn`, API T-VAN, đối soát 2026 & xuất XML chuẩn HTKK/eTax |
 | [fb-ads-optimizer](https://github.com/vbc-official/fb-ads-optimizer) | Meta/Facebook Ads ODAX v24.0 & CAPI Automation / Tự động thiết lập & tối ưu Meta Ads (Luật QC 2026) |
 | [vn-pdpd-privacy-audit](https://github.com/vbc-official/vn-pdpd-privacy-audit) | Kiểm toán tuân thủ Bảo vệ dữ liệu cá nhân (NĐ 13/2023 & Luật BVDLCN 2025/2026) & DPIA |
 | [vn-bhxh-payroll-2026](https://github.com/vbc-official/vn-bhxh-payroll-2026) | Tính lương gross-to-net, BHXH/BHYT/BHTN/KPCĐ & Thuế TNCN 5 bậc 2026 |
