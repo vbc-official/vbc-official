@@ -53,7 +53,7 @@ Kho mã nguồn mở **AI Skill & Bộ công cụ Tự động hóa** (Tiếng V
 | [vps-website-aapanel-shield](https://github.com/vbc-official/vps-website-aapanel-shield) | Linux VPS, aaPanel & Nginx WAF/Anti-CC/Webshell Shield / Bảo vệ tối đa VPS, aaPanel & Website |
 | [vps-auto-panel-manager](https://github.com/vbc-official/vps-auto-panel-manager) | Auto-Hardening VPS Provisioner & aaPanel-Style CLI/API Site Manager / Tự tạo bảo mật & quản trị VPS/Web như aaPanel |
 | [vbc-panel](https://github.com/vbc-official/vbc-panel) | Free Open-Source Zero-Trust AI VPS Control Panel ([Live Demo](https://vbc-official.github.io/vbc-panel/)) / Hệ thống quản trị VPS miễn phí bảo mật 8 lớp tích hợp AI & Terminal |
-| [seo-geo-pagespeed-100](https://github.com/vbc-official/seo-geo-pagespeed-100) | 6/6 SEO & GEO Auditor + Google PageSpeed 100/100 Auto-Optimizer / Kiểm tra & tự động tối ưu SEO, GEO 6/6 đạt PageSpeed 100 Full |
+| [master-seo](https://github.com/vbc-official/master-seo) | 6/6 SEO & GEO Auditor + Google PageSpeed 100/100 Auto-Optimizer / Kiểm tra & tự động tối ưu SEO, GEO 6/6 đạt PageSpeed 100 Full |
 
 ---
 
